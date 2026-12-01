@@ -8,6 +8,7 @@ alt_rank: null,
 state: "California",
 region: "West",
 country: "United States",
+continent: "North America",
 current_population: 39_350_000
 alt_population: 46_880_000
 current_density: 254,
@@ -18,6 +19,7 @@ alt_rank: 2,
 alt_rank: null,
 state: "Texas",
 country: "United States",
+continent: "North America",
 region: "Southwest",
 current_population: 32_110_000
 alt_population: 37_200_000
@@ -29,6 +31,7 @@ alt_rank: 3,
 alt_rank: 
 state: "New York",
 country: "United States",
+continent: "North America",
 region: "Northeast",
 current_population: 20_010_000
 alt_population: 29_655_000
@@ -39,6 +42,7 @@ alt_density: 626
 alt_rank 4,
 state: "Florida",
 country: "United States",
+continent: "North America",
 region: "Southeast",
 current_population: 23_660_000
 alt_population: 28_105_000
@@ -49,6 +53,7 @@ alt_density: 515
 alt_rank 5,
 state: "Illinois",
 country: "United States",
+continent: "North America",
 region: "Midwest",
 current_population: 12_740_000
 alt_population: 16_471_000
@@ -59,6 +64,7 @@ alt_density: 290
 alt_rank 6,
 state: "Pennsylvania",
 country: "United States",
+continent: "North America",
 region: "Northeast",
 current_population: 13_080_000,
 alt_population: 16_300_000,
@@ -69,6 +75,7 @@ alt_density: 353
 alt_rank 7,
 state: "Ohio",
 country: "United States",
+continent: "North America",
 region: "Midwest",
 current_population: 11_950_000,
 alt_population: 14_350_000,
@@ -79,6 +86,7 @@ alt_density: 343
 alt_rank 8,
 state: "Georgia",
 country: "United States",
+continent: "North America",
 region: "Southeast",
 current_population: 11_410_000,
 alt_population: 13_781_000,
@@ -89,6 +97,7 @@ alt_density: 235
 alt_rank 9,
 state: "North Carolina",
 country: "United States",
+continent: "North America",
 region: "Southeast",
 current_population: 11_350_000,
 alt_population: 13_587_000,
@@ -99,6 +108,7 @@ alt_density: 274
 alt_rank 10,
 state: "Michigan",
 country: "United States",
+continent: "North America",
 region: "Midwest",
 current_population: 10_160_000,
 alt_population: 13_160_000,
@@ -109,6 +119,7 @@ alt_density: 227
 alt_rank 11,
 state: "New Jersey",
 country: "United States",
+continent: "North America",
 region: "Norhteast",
 current_population: 9_600_000,
 alt_population: 12_460_000,
@@ -119,6 +130,7 @@ alt_density: 1661
 alt_rank 12,
 state: "Virginia",
 country: "United States",
+continent: "North America",
 region: "Southeast",
 current_population: 8_950_000,
 alt_population: 10_850_000,
@@ -129,6 +141,7 @@ alt_density: 268
 alt_rank 13,
 state: "Arizona",
 country: "United States",
+continent: "North America",
 region: "Southwest",
 current_population: 7_700_000,
 alt_population: 10_584_000,
